@@ -1,0 +1,7 @@
+names:
+  0: license_plate
+nc: 1
+path: C:\Users\gauta\OneDrive\Desktop\EfficientGen-YOLO\data
+test: images/test
+train: images/train
+val: images/val
